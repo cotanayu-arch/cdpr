@@ -1,0 +1,215 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MORE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+<!-- Cyberpunk Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset & base */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Rajdhani', sans-serif; }
+body { background-color: #0b0b0b; color: #f0f0f0; }
+
+/* Header */
+#header {
+    background-color: #050505;
+    padding: 20px 40px;
+    border-bottom: 1px solid #222;
+}
+#header h1 a {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #ff00ff;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+/* Navigation */
+#nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-top: 10px;
+}
+#nav li { position: relative; }
+#nav a {
+    color: #0ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+#nav a:hover { color: #ff00ff; }
+
+/* Dropdown menu */
+#nav li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 5px;
+    min-width: 200px;
+    z-index: 10; /* 確保在其他內容之上 */
+    box-shadow: 0 0 15px #0ff;
+}
+#nav li:hover > ul { display: block; }
+#nav li ul li a {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #0ff;
+    padding: 12px 18px;
+    text-decoration: none;
+    display: block;
+    transition: 0.3s;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 15px #0ff;
+}
+#nav li ul li a:hover {
+    color: #ff00ff;
+    background: rgba(255,0,255,0.15);
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff;
+}
+
+/* Main container */
+#main {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* Large title */
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #ff00ff;
+    text-align: center;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+/* Content boxes */
+.content-box {
+    position: relative;
+    background: #111;
+    border: 3px solid #0ff;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px #0ff;
+}
+.content-box:hover {
+    border-color: #ff00ff;
+    box-shadow: 0 0 30px #ff00ff;
+}
+.content-box img, .content-box video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+.content-text {
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    color: #0ff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #ff00ff;
+}
+
+/* Grid layout */
+.box-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Footer */
+#footer {
+    padding: 30px 20px;
+    background: #050505;
+    border-top: 1px solid #222;
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+}
+#footer a {
+    color: #0ff;
+    text-decoration: none;
+}
+#footer a:hover { color: #ff00ff; }
+</style>
+</head>
+
+<body>
+<div id="page-wrapper">
+
+    <!-- Header -->
+    <div id="header">
+        <h1><a href="index.html" class="neon">MORE</a></h1>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+
+                <!-- GAME Dropdown 修正 -->
+                <li>
+                    <a href="#">GAME</a>
+                    <ul>
+                        <li><a href="https://store.steampowered.com/agecheck/app/1091500/?l=tchinese" target="_blank">CYBERPUNK 2077</a></li>
+                        <li><a href="https://store.steampowered.com/agecheck/app/2138330/" target="_blank">PHANTOM LIBERTY</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="left-sidebar.html">SHOWS</a></li>
+                <li><a href="right-sidebar.html">NEWS</a></li>
+                <li><a href="no-sidebar.html">MORE</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main content -->
+    <div id="main">
+        <h2 class="main-title">Explore More Content</h2>
+
+        <div class="box-grid">
+            <a href="https://www.instagram.com/cyberpunkgame/" target="_blank" class="content-box">
+                <img src="images/7.png" alt="News 1">
+                <div class="content-text">INSTAGRAM</div>
+            </a>
+
+
+            <a href="https://discord.gg/cyberpunkgame" target="_blank" class="content-box">
+                <img src="images/6.png" alt="News 2">
+                <div class="content-text">DISCORD</div>
+            </a>
+
+            <a href="https://www.cyberpunk.net/en/cosplay-guides" target="_blank" class="content-box">
+                <img src="images/8.png" alt="News 3">
+                <div class="content-text">COSPLAY GUIDES</div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer / Official Contact Info -->
+    <div id="footer">
+        <p>Official Contact: <a href="mailto:info@cyberpunk.net">info@cyberpunk.net</a></p>
+        <p>Follow us: 
+            <a href="https://x.com/cyberpunkgame" target="_blank">Twitter</a> | 
+            <a href="https://www.facebook.com/CyberpunkGame" target="_blank">Facebook</a> | 
+            <a href="https://www.youtube.com/user/CyberPunkGame" target="_blank">YouTube</a>
+        </p>
+        <p>&copy; 2026 CD PROJEKT S.A. All rights reserved. | <a href="https://www.cyberpunk.net/tw/en/legal">Legal</a></p>
+    </div>
+
+</div>
+</body>
+</html>
+

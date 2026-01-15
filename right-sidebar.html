@@ -1,0 +1,193 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NEWS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+<!-- Cyberpunk Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset & base */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Rajdhani', sans-serif; }
+body { background-color: #0b0b0b; color: #f0f0f0; }
+
+/* Header */
+#header {
+    background-color: #050505;
+    padding: 20px 40px;
+    border-bottom: 1px solid #222;
+}
+#header h1 a {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #ff00ff;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+/* Navigation */
+#nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-top: 10px;
+}
+#nav a {
+    color: #0ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+#nav a:hover { color: #ff00ff; }
+
+/* Main section */
+#main { padding: 50px; display: flex; flex-direction: column; align-items:center; }
+
+/* 大標題 */
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #ff00ff;
+    text-align: center;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+/* 大圖區 */
+.featured-image {
+    width: 80%;
+    max-width: 900px;
+    margin-bottom: 50px;
+    border: 4px solid #0ff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.featured-image:hover {
+    border-color: #ff00ff;
+    box-shadow: 0 0 30px #ff00ff;
+}
+.featured-image img {
+    width: 100%;
+    display: block;
+}
+
+/* 小新聞卡片 */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+.news-card {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.news-card:hover {
+    border-color: #ff00ff;
+    box-shadow: 0 0 20px #ff00ff;
+}
+.news-card img {
+    width: 100%;
+    display: block;
+}
+.news-content {
+    padding: 20px;
+}
+.news-date {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+.news-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+/* Neon text */
+.neon { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #ff00ff; }
+
+</style>
+</head>
+
+<body>
+<div id="page-wrapper">
+
+    <!-- Header -->
+    <div id="header">
+        <h1><a href="index.html" class="neon">NEWS</a></h1>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="https://www.cyberpunk.net/tw/en/cyberpunk-2077">GAME</a></li>
+                <li><a href="left-sidebar.html">SHOWS</a></li>
+                <li><a href="right-sidebar.html">NEWS</a></li>
+                <li><a href="no-sidebar.html">MORE</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main -->
+    <div id="main">
+
+        <!-- 大標題 -->
+        <h2 class="main-title">It’s All About You! — 5 years of Cyberpunk 2077: Never Fade Away</h2>
+
+        <!-- 中間可點擊大圖 (連到外部) -->
+        <!-- 中間可點擊影片 -->
+<a href="https://www.cyberpunk.net/en/news/51879/its-all-about-you-5-years-of-cyberpunk-2077-never-fade-away" target="_blank" class="featured-video">
+    <video autoplay muted loop playsinline>
+        <!-- 放影片位置 -->
+        <source src="video/Comp 2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</a>
+
+
+        <!-- 三個小方塊 -->
+        <section class="news-grid">
+            <article class="news-card">
+                <!-- 放圖位置 -->
+                <img src="images/3.png" alt="Phantom Liberty Update">
+                <div class="news-content">
+                    <div class="news-date">10 12, 2025</div>
+                    <div class="news-title neon">Cyberpunk 2077 5th Anniversary Trailer — City of Legends</div>
+					 <li><a href="https://www.cyberpunk.net/en/news/51874/cyberpunk-2077-5th-anniversary-trailer-city-of-legends">SEE MORE</a></li>
+            </ul>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <!-- 放圖位置 -->
+                <img src="images/4.png" alt="Cyberpunk 2077 Patch 2.2">
+                <div class="news-content">
+                    <div class="news-date">22 07, 2025</div>
+                    <div class="news-title neon">You Are What You Drive! Photo Mode Contest</div>
+					 <li><a href="https://www.cyberpunk.net/en/news/51728/you-are-what-you-drive-photo-mode-contest">SEE MORE</a></li>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <!-- 放圖位置 -->
+                <img src="images/5.png" alt="Night City Event">
+                <div class="news-content">
+                    <div class="news-date">16 07, 2025</div>
+                    <div class="news-title neon">Update 2.3 Patch Notes</div>
+					 <li><a href="https://www.cyberpunk.net/en/news/51674/update-2-3-patch-notes">SEE MORE</a></li>
+                </div>
+            </article>
+        </section>
+
+    </div>
+
+</div>
+</body>
+</html>
